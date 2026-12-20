@@ -2,6 +2,15 @@
 
 Which stage should an operations team investigate before digitising approvals? This independent simulation connects Python ingestion, SQL analysis and SQLite recovery practice. The optional Oracle RMAN recovery drill uses the same simulated orders. See [the case study](PORTFOLIO.md) and [the beginner walkthrough](START-HERE.md).
 
+## Dashboard preview | Simulated orders
+
+| Approval route | Orders | Mean approval | Mean fulfilment | Shipped after 48 h |
+|---|---:|---:|---:|---:|
+| Manual | 290 | 19.9 h | 18.3 h | 64 (22.1%) |
+| Digital | 310 | 6.4 h | 18.4 h | 0 (0%) |
+
+The generator caps digital orders at 44 hours. To separate that assumption from the policy decision, the [case study](PORTFOLIO.md) replays the same 290 manual orders under four approval deadlines.
+
 ## Run locally
 
 Use Python 3.12 with SQLite 3.38 or newer. No packages required. Open this directory in VS Code and run in the terminal:
