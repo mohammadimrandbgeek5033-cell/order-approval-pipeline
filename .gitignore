@@ -1,0 +1,6 @@
+*.db*
+*.csv
+__pycache__/
+dashboard.html
+*.log
+practice/
